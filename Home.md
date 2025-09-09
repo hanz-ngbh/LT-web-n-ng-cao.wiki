@@ -1,0 +1,1 @@
+WordPress có nhược điểm về bảo mật (dễ bị tấn công do mã nguồn mở phổ biến), hiệu suất chậm (do nhiều plugin/theme không tối ưu), khả năng mở rộng hạn chế (cho web lớn), và chi phí ẩn (khi cần theme/plugin trả phí hoặc hosting cao cấp)
